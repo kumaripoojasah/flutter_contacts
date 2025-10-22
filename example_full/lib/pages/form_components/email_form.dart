@@ -70,7 +70,7 @@ class _EmailFormState extends State<EmailForm> {
                     .map((e) => DropdownMenuItem<EmailLabel>(
                         value: e, child: Text(e.toString())))
                     .toList(),
-                value: _label,
+                initialValue: _label,
                 onChanged: (EmailLabel? label) {
                   setState(() {
                     if (label != null) _label = label;

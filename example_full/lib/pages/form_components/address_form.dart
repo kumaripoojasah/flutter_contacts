@@ -106,7 +106,7 @@ class _AddressFormState extends State<AddressForm> {
                     .map((e) => DropdownMenuItem<AddressLabel>(
                         value: e, child: Text(e.toString())))
                     .toList(),
-                value: _label,
+                initialValue: _label,
                 onChanged: (AddressLabel? label) {
                   setState(() {
                     if (label != null) _label = label;

@@ -68,7 +68,7 @@ class _PhoneFormState extends State<PhoneForm> {
                     .map((e) => DropdownMenuItem<PhoneLabel>(
                         value: e, child: Text(e.toString())))
                     .toList(),
-                value: _label,
+                initialValue: _label,
                 onChanged: (PhoneLabel? label) {
                   setState(() {
                     if (label != null) _label = label;

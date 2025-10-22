@@ -71,7 +71,7 @@ class _SocialMediaFormState extends State<SocialMediaForm> {
                     .map((e) => DropdownMenuItem<SocialMediaLabel>(
                         value: e, child: Text(e.toString())))
                     .toList(),
-                value: _label,
+                initialValue: _label,
                 onChanged: (SocialMediaLabel? label) {
                   setState(() {
                     if (label != null) _label = label;

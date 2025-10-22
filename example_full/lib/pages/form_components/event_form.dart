@@ -101,7 +101,7 @@ class _EventFormState extends State<EventForm> {
                     .map((e) => DropdownMenuItem<EventLabel>(
                         value: e, child: Text(e.toString())))
                     .toList(),
-                value: _label,
+                initialValue: _label,
                 onChanged: (EventLabel? label) {
                   setState(() {
                     if (label != null) _label = label;
